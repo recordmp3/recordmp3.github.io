@@ -21,7 +21,7 @@ line-height: 0.8;
 <h4 class="small"> Department of Computer Science </h4>
 <h4 class="small"> University of Illinois Urbana Champaign </h4>
 <h4 class="small"> <b>Office:</b> CSL 130, 1308 W Main St, Urbana, IL 61801, United States</h4>
-<h4 class="small"> <b>Email:</b> zt15 [at] illinois [dot] edu</h4>
+<h4 class="small"> <b>Email:</b> tangzhenggang233 [at] gmail [dot] com</h4>
 </div>
 </td>
 </tr>
@@ -38,7 +38,7 @@ I’m also generally interested in reinforcement learning and multi-agent system
 
 I'm currently working at Luma AI.
 
-You can check my <a href="tzg_resume.pdf" title="CV">CV</a>, <a href="https://scholar.google.com/citations?user=mGMy_kwAAAAJ" title="gs">Google Scholar</a>, <a href="https://github.com/recordmp3" title="github">Github</a> and <a href="https://www.linkedin.com/in/%E6%AD%A3%E7%BA%B2-%E5%94%90-9a9421201/" title="Linkedin">Linkedin</a> here.
+You can check my <a href="assets/cv.pdf" title="CV">CV</a>, <a href="https://scholar.google.com/citations?user=mGMy_kwAAAAJ" title="gs">Google Scholar</a>, <a href="https://github.com/recordmp3" title="github">Github</a> and <a href="https://www.linkedin.com/in/%E6%AD%A3%E7%BA%B2-%E5%94%90-9a9421201/" title="Linkedin">Linkedin</a> here.
 
 # Publications and Preprints.
 
